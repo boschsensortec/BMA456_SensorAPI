@@ -4372,6 +4372,9 @@ static void unpack_accel_data(struct bma4_accel *accel_data,
         accel_data->y = (accel_data->y / 0x04);
         accel_data->z = (accel_data->z / 0x04);
     }
+    
+    /* Get the re-mapped accelerometer data */
+    get_remapped_data(accel_data, dev);
 }
 
 /*!
